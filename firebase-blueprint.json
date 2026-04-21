@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Інформація про зареєстрованого учня.",
+      "type": "object",
+      "properties": {
+        "displayName": { "type": "string", "description": "Ім'я користувача" },
+        "email": { "type": "string", "format": "email", "description": "Електронна пошта" },
+        "photoURL": { "type": "string", "description": "Посилання на фото" },
+        "registeredAt": { "type": "string", "format": "date-time", "description": "Дата реєстрації" },
+        "lastActive": { "type": "string", "format": "date-time", "description": "Остання активність" },
+        "role": { "type": "string", "enum": ["student", "admin"], "description": "Роль у системі" }
+      },
+      "required": ["email", "registeredAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Профілі студентів та адміністраторів."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Teenage Helper",
+  "description": "Потужна освітня платформа для тінейджерів. Всі шкільні предмети, формули, допомога від ШІ та інструменти для успіху.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
